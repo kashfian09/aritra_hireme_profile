@@ -77,6 +77,13 @@ p {
     margin: 7px 0;
 }
 
+.links {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
 .intro {
     font-size: 1.02rem;
 }
