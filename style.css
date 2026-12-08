@@ -11,6 +11,8 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed;
     line-height: 1.6;
+
+    min-height: 100vh;
 }
 
 header {
@@ -118,8 +120,9 @@ a {
 
 footer {
     text-align: center;
-    color: #718294;
-    padding: 15px;
+    color: #245b91;
+    padding: 20px;
     font-size: 0.85rem;
+    margin-top: 20px;
 }
 
