@@ -112,6 +112,31 @@ p {
     padding-bottom: 0;
 }
 
+.fun-facts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.fact {
+    background-color: #f4f8fc;
+    width: 33%;
+    text-align: center;
+    border: 1px solid #d8e3ee;
+    padding: 15px;
+}
+
+.fact img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.fact p {
+    margin-top: 12px;
+}
+
 a {
     color: #2469a6;
 }
@@ -123,4 +148,6 @@ footer {
     font-size: 0.85rem;
     margin-top: 20px;
 }
+
+
 
